@@ -1,0 +1,164 @@
+header {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 30px;
+    display: flex;
+    font-family: josefin sans;
+}
+.navbar {
+    display: flex;
+    gap: 50px;
+    margin-left: 300px;
+    margin-top: 20px;
+}
+.navbar a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #3e3c3d;
+    font-family:Georgia, serif;
+    font-style: italic;
+
+
+}
+.navbar a:hover {
+    color: #b71d58;
+}
+.logo{
+    font-size: 30px;
+    font-family: josefin sans;
+    color:#3a1523;
+    margin-top: 10px;
+    text-decoration: none;
+}
+.logo span{
+    color:#b71d58;
+}
+.hero{
+    font-family: josefin sans;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    padding: 50px 20px;
+    font-style: italic;
+}
+.hero span{
+    color:#b71d58;
+    font-family: josefin sans;
+}
+.btn{
+    color:aliceblue;
+    text-decoration: none;
+    background-color:#b71d58;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+
+
+.container {
+    background-color: #f8eef2;
+    text-align: center;
+    padding: 60px 100px;
+}
+
+.container h2 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+
+
+.work {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #f8eef2;
+    padding: 0 100px 60px;
+}
+
+.carte {
+    background-color: white;
+    border: 1px solid #ead6df;
+    padding: 30px;
+    text-align: center;
+    flex: 1;
+}
+
+.carte h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.carte p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+
+.proudact {
+    text-align: center;
+    padding: 60px 100px;
+}
+
+.proudact h3 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #ead6df;
+    color: #777;
+}
+
+.proudact {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.proudact > h3 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.proudact .work {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 10%;
+    background-color: white;
+}
+
+.proudact .carte {
+    flex: 1;
+    padding: 30px 20px;
+    border: 1px solid #ead6df;
+    background-color: white;
+    text-align: center;
+}
+
+.proudact .carte h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.proudact .carte p {
+    font-size: 14px;
+    color: #777;
+}
+
+.proudact .carte strong {
+    display: block;
+    color: #b71d58;
+    margin-top: 15px;
+}
